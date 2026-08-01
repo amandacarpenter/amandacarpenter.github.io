@@ -25,7 +25,6 @@
     toggle.addEventListener('click', function () {
       var next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
       root.setAttribute('data-theme', next);
-      try { localStorage.setItem('atc-theme', next); } catch (e) { /* storage blocked */ }
       syncToggle();
     });
   }

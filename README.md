@@ -106,7 +106,7 @@ Update the canonical and Open Graph URLs in `index.html` (`<link rel="canonical"
 
 - **Palette** derived from Amanda's existing street-art brand illustration: warm ivory `#faf6ef`, deep ink `#14201f`, one teal accent `#0c6b71`, coral `#c2482e` reserved for small non-text highlights. Dark theme is a separate token set, not an inversion.
 - **Type**: Fraunces (display) + Public Sans (body), loaded from Google Fonts with `preconnect`.
-- **Theme toggle** writes to `localStorage` under `atc-theme`; an inline pre-paint script prevents a flash of the wrong theme. Falls back to `prefers-color-scheme`.
+- **Theme toggle** defaults to `prefers-color-scheme` and keeps the visitor's manual choice in memory for the current page view. It does not require cookies or browser storage.
 - **Accessibility**: skip link, semantic landmarks, unbroken h1→h4 outline, descriptive alt text on every image, visible focus rings, 44px minimum interactive targets, `prefers-reduced-motion` fully bypasses the scroll-reveal animation, and no content depends on JavaScript to be readable.
 - **Contrast** (measured): body text 10.0:1, muted text 5.2:1, teal accent on ivory 5.8:1, dark-mode accent 8.8:1 — all above WCAG 2.1 AA.
 - Every external link uses `target="_blank" rel="noopener noreferrer"`.
