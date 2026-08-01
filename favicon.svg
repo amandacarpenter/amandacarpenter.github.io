@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-label="Amanda the Carpenter monogram">
+  <rect width="32" height="32" rx="6" fill="#14201f"/>
+  <g fill="none" stroke="#faf6ef" stroke-width="2.8" stroke-linecap="square">
+    <path d="M6.5 26 16 8.5 25.5 26"/>
+    <path d="M11 20h10"/>
+  </g>
+  <path d="M16 3.2l2.6 2.6L16 8.4l-2.6-2.6z" fill="#6fd0cf"/>
+</svg>
