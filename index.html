@@ -1,0 +1,793 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amanda Carpenter — Instructional Designer &amp; Accessibility Specialist</title>
+<meta name="description" content="Amanda Carpenter is an instructional designer, accessibility specialist, and educator in Southern California. Inclusive eLearning, WCAG 2.1/2.2 AA accessibility consulting, AI integration, video, and web design.">
+<meta name="author" content="Amanda Carpenter">
+<meta name="theme-color" content="#faf6ef" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0f1817" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://amandathecarpenter.com/">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Amanda Carpenter">
+<meta property="og:title" content="Amanda Carpenter — Instructional Designer &amp; Accessibility Specialist">
+<meta property="og:description" content="Inclusive, innovative learning experiences. Instructional design, accessibility consulting, AI integration, and media production.">
+<meta property="og:url" content="https://amandathecarpenter.com/">
+<meta property="og:image" content="https://amandathecarpenter.com/assets/img/brand-art.webp">
+<meta property="og:image:alt" content="Detail of a colorful street-art mural of a bird, used as Amanda Carpenter's brand artwork.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Amanda Carpenter — Instructional Designer &amp; Accessibility Specialist">
+<meta name="twitter:description" content="Inclusive, innovative learning experiences. Instructional design, accessibility consulting, AI integration, and media production.">
+<meta name="twitter:image" content="https://amandathecarpenter.com/assets/img/brand-art.webp">
+
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="favicon.svg">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=Public+Sans:ital,wght@0,400;0,600;0,700;1,400&display=swap">
+<link rel="stylesheet" href="assets/css/styles.css">
+<link rel="preload" as="image" href="assets/img/amanda-portrait.webp" fetchpriority="high">
+
+<script>
+  // Set theme before paint to avoid a flash. Kept tiny and inline on purpose.
+  (function () {
+    document.documentElement.classList.add('js');
+    try {
+      var saved = localStorage.getItem('atc-theme');
+      var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+      document.documentElement.setAttribute('data-theme', saved || (prefersDark ? 'dark' : 'light'));
+    } catch (e) {
+      document.documentElement.setAttribute('data-theme', 'light');
+    }
+  })();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Amanda Carpenter",
+  "alternateName": "Amanda the Carpenter",
+  "jobTitle": "Instructional Designer and Accessibility Specialist",
+  "email": "mailto:amandathecarpenter@gmail.com",
+  "url": "https://amandathecarpenter.com/",
+  "image": "https://amandathecarpenter.com/assets/img/amanda-portrait.webp",
+  "description": "Instructional designer, accessibility specialist, and educator focused on inclusive, innovative learning experiences.",
+  "address": { "@type": "PostalAddress", "addressRegion": "CA", "addressCountry": "US" },
+  "alumniOf": {
+    "@type": "CollegeOrUniversity",
+    "name": "California State University, Fullerton"
+  },
+  "hasCredential": {
+    "@type": "EducationalOccupationalCredential",
+    "credentialCategory": "degree",
+    "educationalLevel": "Master of Science",
+    "name": "Master of Science, Instructional Design and Technology (MSIDT)"
+  },
+  "knowsAbout": [
+    "Instructional design",
+    "Digital accessibility",
+    "WCAG 2.1 and 2.2 AA",
+    "Section 508 compliance",
+    "eLearning development",
+    "Learning management systems",
+    "AI integration for learning",
+    "Video production",
+    "Web design"
+  ],
+  "sameAs": [
+    "https://www.linkedin.com/in/amandathecarpenter/",
+    "https://www.youtube.com/@amandateachestech"
+  ]
+}
+</script>
+</head>
+
+<body>
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<header class="site-header" id="top">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top" aria-label="Amanda the Carpenter — home">
+      <svg class="brand__mark" viewBox="0 0 36 32" fill="none" aria-hidden="true" focusable="false">
+        <path class="mark-stroke" d="M4.5 28 18 4.5 31.5 28" stroke-width="3" stroke-linecap="square" stroke-linejoin="miter"/>
+        <path class="mark-stroke" d="M10.5 19.5h15" stroke-width="3" stroke-linecap="square"/>
+        <path class="mark-node" d="M18 0l3.4 3.4L18 6.8l-3.4-3.4z"/>
+      </svg>
+      <span class="brand__text">
+        <span class="brand__name">Amanda the Carpenter</span>
+        <span class="brand__tag">Builder of Creativity</span>
+      </span>
+    </a>
+
+    <div class="header-tools">
+      <nav class="nav" aria-label="Primary">
+        <ul>
+          <li><a href="#work">Work</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button class="icon-btn theme-toggle" type="button" id="theme-toggle" aria-pressed="false">
+        <span class="visually-hidden">Switch to dark theme</span>
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true" focusable="false">
+          <circle cx="12" cy="12" r="4"/><path d="M12 2v2m0 16v2M2 12h2m16 0h2M4.9 4.9l1.4 1.4m11.4 11.4 1.4 1.4M19.1 4.9l-1.4 1.4M6.3 17.7l-1.4 1.4"/>
+        </svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+          <path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/>
+        </svg>
+      </button>
+
+      <button class="icon-btn menu-btn" type="button" id="menu-btn" aria-expanded="false" aria-controls="mobile-nav">
+        <span class="visually-hidden">Open menu</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true" focusable="false">
+          <path d="M4 7h16M4 12h16M4 17h16"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <nav class="mobile-nav" id="mobile-nav" aria-label="Primary mobile" hidden>
+    <div class="wrap">
+      <ul>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+</header>
+
+<main id="main">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap wrap--wide">
+      <div class="hero__grid">
+        <div>
+          <p class="hero__kicker">
+            <span>Instructional Design</span><span class="dot" aria-hidden="true"></span>
+            <span>Accessibility</span><span class="dot" aria-hidden="true"></span>
+            <span>Southern California</span>
+          </p>
+          <h1 id="hero-title">Learning that <em>leaves</em> no one out.</h1>
+          <p class="hero__blurb">
+            I&rsquo;m Amanda Carpenter — a designer, accessibility specialist, and educator who builds
+            inclusive, innovative learning experiences for colleges, nonprofits, and businesses.
+          </p>
+          <div class="hero__actions">
+            <a class="btn" href="#work">See selected work</a>
+            <a class="btn btn--ghost" href="mailto:amandathecarpenter@gmail.com?subject=Design%20Request">Start a project</a>
+          </div>
+        </div>
+
+        <div class="hero__portrait">
+          <img src="assets/img/amanda-portrait.webp" width="1000" height="1672"
+               alt="Amanda Carpenter, smiling, in a black top — black-and-white portrait." fetchpriority="high" decoding="async">
+        </div>
+      </div>
+    </div>
+
+    <div class="quote-band">
+      <div class="wrap wrap--wide grid">
+        <blockquote>
+          &ldquo;Great design teaches. Bold design transforms. Universal design makes sure no one gets left out.&rdquo;
+          <cite>Amanda Carpenter</cite>
+        </blockquote>
+        <ul class="facts">
+          <li><b>M.S. Instructional Design &amp; Technology</b><span>California State University, Fullerton</span></li>
+          <li><b>Accessibility-first practice</b><span>WCAG 2.1 / 2.2 AA and Section 508 informed</span></li>
+          <li><b>Higher ed, nonprofit &amp; industry</b><span>Course design, training, media, and web</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ WORK ============ -->
+  <section class="section" id="work" aria-labelledby="work-title">
+    <div class="wrap wrap--wide">
+      <div class="section__head">
+        <div>
+          <span class="eyebrow eyebrow--accent">Selected work</span>
+          <h2 id="work-title">Projects built to be used — and usable.</h2>
+        </div>
+        <p class="lede">
+          A mix of websites, training video, interactive learning objects, and course design.
+          Each one started with the same question: who might this leave behind, and how do we fix that first?
+        </p>
+      </div>
+
+      <!-- Web -->
+      <h3 class="eyebrow" id="work-web" style="margin-bottom:1.25rem;">Web design &amp; development</h3>
+      <div class="work-grid reveal" role="list" aria-labelledby="work-web">
+        <article class="card card--feature col-7" role="listitem">
+          <div class="card__media">
+            <img src="assets/img/site-accessiblecoursematerials.webp" width="1300" height="812" loading="lazy" decoding="async"
+                 alt="Homepage of accessiblecoursematerials.com showing students at computers with the headline &lsquo;Helping make learning accessible&rsquo;.">
+          </div>
+          <div class="card__body">
+            <p class="card__tag">Website &middot; Accessibility education</p>
+            <h4 class="card__title"><a href="https://www.accessiblecoursematerials.com/" target="_blank" rel="noopener noreferrer">Accessible Course Materials</a></h4>
+            <p class="card__text">
+              A resource site that teaches faculty and staff how to make course materials accessible — including
+              a self-check walkthrough and practical remediation guidance for documents, media, and web content.
+              Designed, written, and built end to end.
+            </p>
+            <p class="card__meta">Design &middot; Content &middot; Build &middot; Opens in a new tab</p>
+          </div>
+        </article>
+
+        <article class="card col-5" role="listitem">
+          <div class="card__media">
+            <img src="assets/img/site-tricitychaplains.webp" width="1300" height="812" loading="lazy" decoding="async"
+                 alt="Tri City Chaplains homepage with the Circles of Hope logo and the headline &lsquo;Discover your purpose by doing good together&rsquo;.">
+          </div>
+          <div class="card__body">
+            <p class="card__tag">Website &middot; Nonprofit</p>
+            <h4 class="card__title"><a href="https://www.tricitychaplains.org/" target="_blank" rel="noopener noreferrer">Tri-City Chaplains</a></h4>
+            <p class="card__text">
+              Site design and development for a nonprofit that provides first responder and chaplaincy training —
+              clear information architecture, a prominent giving path, and readable type at every breakpoint.
+            </p>
+            <p class="card__meta">Design &middot; Build &middot; Opens in a new tab</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ART BAND ============ -->
+  <figure class="art-band" style="margin:0;">
+    <img src="assets/img/brand-art.webp" width="1800" height="1200" loading="lazy" decoding="async"
+         alt="Close-up of a street-art mural: a bird's eye and beak rendered in teal, coral, red and green geometric shapes surrounded by painted flowers and leaves.">
+    <figcaption>
+      <span class="wrap wrap--wide">
+        The mural that gave this site its palette. Bold color, hard edges, nothing accidental — the same idea behind
+        &ldquo;Amanda the Carpenter, Builder of Creativity.&rdquo;
+      </span>
+    </figcaption>
+  </figure>
+
+  <!-- ============ VIDEO ============ -->
+  <section class="section" aria-labelledby="video-title">
+    <div class="wrap wrap--wide">
+      <div class="section__head">
+        <div>
+          <span class="eyebrow eyebrow--accent">Video &amp; workshops</span>
+          <h2 id="video-title">Teaching on camera.</h2>
+        </div>
+        <p class="lede">
+          Scripted, recorded, and edited in-house — workshop recordings for educators and short training videos for
+          students and staff. Published on the <a href="https://www.youtube.com/@amandateachestech" target="_blank" rel="noopener noreferrer">Amanda Teaches Tech</a> channel.
+        </p>
+      </div>
+
+      <h3 class="visually-hidden">Video and workshop recordings</h3>
+      <div class="work-grid reveal" role="list">
+        <article class="card card--feature col-8" role="listitem">
+          <div class="card__media card__media--wide">
+            <img src="assets/img/video-canva-elearning.webp" width="1280" height="720" loading="lazy" decoding="async"
+                 alt="Title card for the workshop recording &lsquo;Creating eLearning with Canva&rsquo;.">
+            <span class="play-badge"><svg viewBox="0 0 12 12" fill="currentColor" aria-hidden="true" focusable="false"><path d="M2 1l8 5-8 5z"/></svg>Workshop recording</span>
+          </div>
+          <div class="card__body">
+            <p class="card__tag">Workshop &middot; eLearning authoring</p>
+            <h4 class="card__title"><a href="https://www.youtube.com/watch?v=VJaW7cQk9H4" target="_blank" rel="noopener noreferrer">Creating eLearning with Canva</a></h4>
+            <p class="card__text">
+              A hands-on session on building visually compelling, interactive modules in Canva — multimedia,
+              navigation that makes sense, and embedding the finished module directly into a Canvas course.
+            </p>
+            <p class="card__meta">Watch on YouTube &middot; Opens in a new tab</p>
+          </div>
+        </article>
+
+        <article class="card col-4" role="listitem">
+          <div class="card__media">
+            <img src="assets/img/video-ai-toolkit.webp" width="1280" height="720" loading="lazy" decoding="async"
+                 alt="Title card for the workshop recording &lsquo;Your AI Accessibility Toolkit&rsquo;.">
+            <span class="play-badge"><svg viewBox="0 0 12 12" fill="currentColor" aria-hidden="true" focusable="false"><path d="M2 1l8 5-8 5z"/></svg>Workshop recording</span>
+          </div>
+          <div class="card__body">
+            <p class="card__tag">Workshop &middot; AI + accessibility</p>
+            <h4 class="card__title"><a href="https://www.youtube.com/watch?v=iruyWITKxCg" target="_blank" rel="noopener noreferrer">Your AI Accessibility Toolkit</a></h4>
+            <p class="card__text">Where generative AI genuinely helps accessibility work — and where a human still has to check it.</p>
+            <p class="card__meta">Watch on YouTube &middot; Opens in a new tab</p>
+          </div>
+        </article>
+
+        <article class="card col-4" role="listitem">
+          <div class="card__media">
+            <img src="assets/img/video-alt-tags.webp" width="1280" height="720" loading="lazy" decoding="async"
+                 alt="Title card for &lsquo;Harnessing AI for Accessibility — Alt Tags&rsquo;.">
+            <span class="play-badge"><svg viewBox="0 0 12 12" fill="currentColor" aria-hidden="true" focusable="false"><path d="M2 1l8 5-8 5z"/></svg>Training video</span>
+          </div>
+          <div class="card__body">
+            <p class="card__tag">Training &middot; Alt text</p>
+            <h4 class="card__title"><a href="https://www.youtube.com/watch?v=xaW_I3T-hak" target="_blank" rel="noopener noreferrer">Harnessing AI for Accessibility: Alt Tags</a></h4>
+            <p class="card__text">Using ChatGPT and Canva to draft alt text quickly, then editing it so it actually describes the image.</p>
+            <p class="card__meta">Watch on YouTube &middot; Opens in a new tab</p>
+          </div>
+        </article>
+
+        <article class="card col-4" role="listitem">
+          <div class="card__media">
+            <img src="assets/img/video-captioning.webp" width="1280" height="720" loading="lazy" decoding="async"
+                 alt="Title card for &lsquo;Harnessing AI for Accessibility — Captioning with AI&rsquo;.">
+            <span class="play-badge"><svg viewBox="0 0 12 12" fill="currentColor" aria-hidden="true" focusable="false"><path d="M2 1l8 5-8 5z"/></svg>Training video</span>
+          </div>
+          <div class="card__body">
+            <p class="card__tag">Training &middot; Captions</p>
+            <h4 class="card__title"><a href="https://www.youtube.com/watch?v=s0mMmXBkoCs" target="_blank" rel="noopener noreferrer">Harnessing AI for Accessibility: Captioning</a></h4>
+            <p class="card__text">A workflow for auto-captioning course media and correcting it to a standard that holds up.</p>
+            <p class="card__meta">Watch on YouTube &middot; Opens in a new tab</p>
+          </div>
+        </article>
+
+        <article class="card col-4" role="listitem">
+          <div class="card__media">
+            <img src="assets/img/video-self-service.webp" width="1280" height="720" loading="lazy" decoding="async"
+                 alt="Title card for the student training video &lsquo;Navigating Your Self-Service Account for Students&rsquo;.">
+            <span class="play-badge"><svg viewBox="0 0 12 12" fill="currentColor" aria-hidden="true" focusable="false"><path d="M2 1l8 5-8 5z"/></svg>Training video</span>
+          </div>
+          <div class="card__body">
+            <p class="card__tag">Training &middot; Student support</p>
+            <h4 class="card__title"><a href="https://www.youtube.com/watch?v=1_isy1SEzBg" target="_blank" rel="noopener noreferrer">Navigating Self-Service for Students</a></h4>
+            <p class="card__text">Screen-recorded walkthrough showing students how to find their account tools and browse for classes.</p>
+            <p class="card__meta">Watch on YouTube &middot; Opens in a new tab</p>
+          </div>
+        </article>
+
+        <article class="card card--note col-8" role="listitem">
+          <div class="card__body">
+            <p class="card__tag">Channel &middot; Amanda Teaches Tech</p>
+            <h4 class="card__title"><a href="https://www.youtube.com/@amandateachestech" target="_blank" rel="noopener noreferrer">30+ free how-to videos for faculty and students</a></h4>
+            <p class="card__text">
+              Short, captioned walkthroughs covering Canvas, Canva, DesignPlus, Microsoft 365, and accessible course
+              production &mdash; produced as ongoing support for the people I train.
+            </p>
+            <p class="card__meta">Visit the channel &middot; Opens in a new tab</p>
+          </div>
+        </article>
+
+        <article class="card col-4" role="listitem">
+          <div class="card__media">
+            <img src="assets/img/video-click-code-teach.webp" width="1280" height="720" loading="lazy" decoding="async"
+                 alt="Title card for the workshop recording &lsquo;Click It. Code It. Teach It.&rsquo;">
+            <span class="play-badge"><svg viewBox="0 0 12 12" fill="currentColor" aria-hidden="true" focusable="false"><path d="M2 1l8 5-8 5z"/></svg>Workshop recording</span>
+          </div>
+          <div class="card__body">
+            <p class="card__tag">Workshop &middot; Interactive content</p>
+            <h4 class="card__title"><a href="https://www.youtube.com/watch?v=CrhtQkAOxjM" target="_blank" rel="noopener noreferrer">Click It. Code It. Teach It.</a></h4>
+            <p class="card__text">Building interactive, browser-based learning objects that drop straight into an LMS page.</p>
+            <p class="card__meta">Watch on YouTube &middot; Opens in a new tab</p>
+          </div>
+        </article>
+      </div>
+
+      <p class="card__meta" style="margin-top:1.5rem;">
+        Also produced: a virtual graduation ceremony video, plus a library of Canvas, Canva, and Microsoft 365
+        how-to videos for faculty and students.
+      </p>
+    </div>
+  </section>
+
+  <!-- ============ ELEARNING ============ -->
+  <section class="section section--alt" aria-labelledby="elearning-title">
+    <div class="wrap wrap--wide">
+      <div class="section__head">
+        <div>
+          <span class="eyebrow eyebrow--accent">Interactive eLearning</span>
+          <h2 id="elearning-title">Learning objects people can poke at.</h2>
+        </div>
+        <p class="lede">
+          Browser-based simulations and practice activities, built with HTML, CSS, and JavaScript or in authoring
+          tools, and designed to work with a keyboard and a screen reader — not just a mouse.
+        </p>
+      </div>
+
+      <h3 class="visually-hidden">eLearning case studies</h3>
+      <div class="work-grid reveal" style="margin-bottom:2.5rem;" role="list">
+        <article class="card card--note col-7" role="listitem">
+          <div class="card__body">
+            <p class="card__tag">Case study &middot; Food service training</p>
+            <h4 class="card__title">A virtual kitchen for Wienerschnitzel</h4>
+            <p class="card__text">
+              Employees needed to practice assembling recipes correctly before doing it on a live line. I built an
+              interactive virtual kitchen where they could step through the stations and build each item — repeatable
+              practice, no food waste, and consistent instruction across locations.
+            </p>
+            <p class="card__text">
+              Related work: online training for <strong>Escoffier</strong> culinary students, converting
+              kitchen-floor instruction into self-paced online modules.
+            </p>
+            <p class="card__meta">Interaction design &middot; Media production &middot; Development</p>
+          </div>
+        </article>
+
+        <article class="card col-5" role="listitem">
+          <div class="card__media card__media--contain">
+            <img src="assets/img/ai-robot-art.webp" width="900" height="900" loading="lazy" decoding="async"
+                 alt="Illustration of a teal robot rendered in a bold street-art style against a dark background with stars and swirls.">
+          </div>
+          <div class="card__body">
+            <p class="card__tag">Practice area &middot; AI in learning design</p>
+            <h4 class="card__title">AI as a production assistant</h4>
+            <p class="card__text">
+              Using generative AI for first-draft alt text, captions, storyboards, imagery, and code scaffolding —
+              always with a human accessibility review before anything ships to learners.
+            </p>
+          </div>
+        </article>
+      </div>
+
+      <h3 class="eyebrow" id="objects-title" style="margin-bottom:0;">Interactive learning objects</h3>
+      <ul class="object-list" aria-labelledby="objects-title">
+        <li>
+          <h4>Color Accessibility Simulator</h4>
+          <p>An interactive contrast checker that lets designers test foreground and background pairings against WCAG contrast ratios and see the result immediately.</p>
+        </li>
+        <li>
+          <h4>Interactive Kitchen Tour</h4>
+          <p>A clickable kitchen map used in food-service onboarding to introduce each station and its equipment before a shift.</p>
+        </li>
+        <li>
+          <h4>Spanish Flash Cards</h4>
+          <p>A flip-card vocabulary drill with keyboard navigation and audio-friendly pacing for self-study.</p>
+        </li>
+        <li>
+          <h4>Solar System Simulator</h4>
+          <p>An exploratory model of the solar system for K&ndash;12 science, pairing visuals with plain-language facts for each body.</p>
+        </li>
+        <li>
+          <h4>Moon Phase Drag &amp; Drop</h4>
+          <p>A labeling activity for the phases of the moon, with a non-drag fallback so the task is completable without a pointer.</p>
+        </li>
+        <li>
+          <h4>Seed-to-Sprout Growth Simulator</h4>
+          <p>A time-based simulation of germination that lets learners change conditions and observe the effect.</p>
+        </li>
+      </ul>
+      <p class="card__meta" style="margin-top:1.25rem;">
+        These objects were previously embedded on a hosted site and are being republished. Live demos are available on request.
+      </p>
+    </div>
+  </section>
+
+  <!-- ============ COURSE DESIGN & VISUAL ============ -->
+  <section class="section" aria-labelledby="design-title">
+    <div class="wrap wrap--wide">
+      <div class="section__head">
+        <div>
+          <span class="eyebrow eyebrow--accent">Course design &amp; visual communication</span>
+          <h2 id="design-title">The unglamorous work that makes courses work.</h2>
+        </div>
+        <p class="lede">
+          Course shells, banners, job aids, and infographics — consistent structure, readable typography, real alt
+          text, and color that passes contrast before it gets to look nice.
+        </p>
+      </div>
+
+      <h3 class="visually-hidden">Course design and visual communication projects</h3>
+      <div class="work-grid reveal" role="list">
+        <article class="card col-6" role="listitem">
+          <div class="card__media card__media--contain">
+            <img src="assets/img/holyfamily-courses.webp" width="900" height="900" loading="lazy" decoding="async"
+                 alt="Six Canvas Commons listings titled Mobile Friendly Home Page in different color schemes, each authored by Amanda Carpenter and showing desktop, tablet, and phone previews.">
+          </div>
+          <div class="card__body">
+            <p class="card__tag">Higher ed &middot; Canvas templates</p>
+            <h4 class="card__title">Mobile-friendly Canvas home pages</h4>
+            <p class="card__text">A family of responsive course home-page templates in several color schemes, published to Canvas Commons so any instructor can import one and keep navigation consistent for students.</p>
+          </div>
+        </article>
+
+        <article class="card col-3" role="listitem">
+          <div class="card__media card__media--tall card__media--contain">
+            <img src="assets/img/canvas-infographic.webp" width="672" height="900" loading="lazy" decoding="async"
+                 alt="Numbered nine-step infographic titled &lsquo;How to copy a Canvas course to another Canvas course&rsquo;.">
+          </div>
+          <div class="card__body">
+            <p class="card__tag">Job aid</p>
+            <h4 class="card__title">Canvas how-to infographics</h4>
+            <p class="card__text">Step-numbered visual guides for faculty, written to stand alone without a trainer in the room.</p>
+          </div>
+        </article>
+
+        <article class="card col-3" role="listitem">
+          <div class="card__media card__media--tall card__media--contain">
+            <img src="assets/img/onair-body-language.webp" width="757" height="900" loading="lazy" decoding="async"
+                 alt="Two-part reference chart contrasting recommended and discouraged on-air presentation body language.">
+          </div>
+          <div class="card__body">
+            <p class="card__tag">Training asset</p>
+            <h4 class="card__title">On-air presentation reference</h4>
+            <p class="card__text">A do/don't chart for staff recording video, used as a quick pre-shoot checklist.</p>
+          </div>
+        </article>
+
+        <article class="card col-4" role="listitem">
+          <div class="card__media card__media--banner">
+            <img src="assets/img/uk-social-work.webp" width="900" height="222" loading="lazy" decoding="async"
+                 alt="Course banner for a University of Kentucky College of Social Work course, SW 000.">
+          </div>
+          <div class="card__body">
+            <p class="card__tag">Higher ed &middot; Banner system</p>
+            <h4 class="card__title">University of Kentucky course banners</h4>
+            <p class="card__text">Branded, legible course headers built to a template so a program can extend them without a designer.</p>
+          </div>
+        </article>
+
+        <article class="card col-4" role="listitem">
+          <div class="card__media card__media--banner">
+            <img src="assets/img/cleft-classroom.webp" width="900" height="222" loading="lazy" decoding="async"
+                 alt="Banner reading &lsquo;Virtual classroom for cleft team care&rsquo; with a partner organization logo.">
+          </div>
+          <div class="card__body">
+            <p class="card__tag">Healthcare &middot; Virtual classroom</p>
+            <h4 class="card__title">Virtual Classroom for Cleft Team Care</h4>
+            <p class="card__text">Identity and course furniture for a clinical education program delivered to distributed care teams.</p>
+          </div>
+        </article>
+
+        <article class="card col-4" role="listitem">
+          <div class="card__media card__media--banner">
+            <img src="assets/img/ptap-course.webp" width="900" height="223" loading="lazy" decoding="async"
+                 alt="Course banner for PTAP 2210 showing a clinical setting.">
+          </div>
+          <div class="card__body">
+            <p class="card__tag">Allied health &middot; Course design</p>
+            <h4 class="card__title">PTAP 2210 course identity</h4>
+            <p class="card__text">Course-level visual identity for an allied-health program, matched to the LMS template.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SERVICES ============ -->
+  <section class="section section--alt" id="services" aria-labelledby="services-title">
+    <div class="wrap wrap--wide">
+      <div class="section__head">
+        <div>
+          <span class="eyebrow eyebrow--accent">Services</span>
+          <h2 id="services-title">How I can help.</h2>
+        </div>
+        <p class="lede">
+          Engagements range from a one-off accessibility audit to designing and building an entire program.
+          Happy to work with your team, or to hand over something they can maintain themselves.
+        </p>
+      </div>
+
+      <ul class="services">
+        <li>
+          <div>
+            <h3>Instructional Design &amp; Development</h3>
+            <p>Analysis, outcomes, storyboards, activities, assessment, and build — for online, hybrid, and in-person delivery.</p>
+          </div>
+        </li>
+        <li>
+          <div>
+            <h3>Accessibility Consulting &amp; Auditing</h3>
+            <p>Reviews of courses, documents, media, and web content against WCAG 2.1 / 2.2 AA and Section 508 expectations, with prioritized remediation guidance.</p>
+          </div>
+        </li>
+        <li>
+          <div>
+            <h3>AI Consulting &amp; Integration</h3>
+            <p>Practical, policy-aware ways to use generative AI in course production — with quality and accessibility checks built into the workflow.</p>
+          </div>
+        </li>
+        <li>
+          <div>
+            <h3>Graphic Design &amp; Custom Media</h3>
+            <p>Banners, infographics, job aids, illustration, and branded course assets that stay legible and high-contrast.</p>
+          </div>
+        </li>
+        <li>
+          <div>
+            <h3>Video Production &amp; Editing</h3>
+            <p>Scripting, screen capture, filming, editing, captioning, and transcripts for training and marketing video.</p>
+          </div>
+        </li>
+        <li>
+          <div>
+            <h3>eLearning Development &amp; LMS Management</h3>
+            <p>SCORM and web-based modules, course shell setup, migration, gradebook configuration, and faculty support.</p>
+          </div>
+        </li>
+        <li>
+          <div>
+            <h3>Online Course Creation &amp; Conversion</h3>
+            <p>Turning face-to-face curriculum into online or hybrid courses without losing what made them work.</p>
+          </div>
+        </li>
+        <li>
+          <div>
+            <h3>Web Design &amp; Development</h3>
+            <p>Small-to-mid sites for nonprofits, programs, and businesses — responsive, accessible, and easy to update.</p>
+          </div>
+        </li>
+      </ul>
+
+      <div class="caps">
+        <div class="caps__group">
+          <h3>Design &amp; development</h3>
+          <ul class="tags">
+            <li>Adobe Captivate</li><li>Articulate Storyline</li><li>Adobe Illustrator</li><li>Photoshop</li>
+            <li>Premiere Pro</li><li>Acrobat</li><li>Camtasia</li><li>Vyond</li><li>Canva</li>
+          </ul>
+        </div>
+        <div class="caps__group">
+          <h3>Web &amp; platforms</h3>
+          <ul class="tags">
+            <li>HTML</li><li>CSS</li><li>JavaScript</li><li>WordPress</li><li>Shopify</li><li>Wix</li><li>SharePoint</li>
+          </ul>
+        </div>
+        <div class="caps__group">
+          <h3>LMS &amp; eLearning</h3>
+          <ul class="tags">
+            <li>Canvas</li><li>Moodle</li><li>Blackboard</li><li>Litmos</li><li>SCORM packaging</li>
+          </ul>
+        </div>
+        <div class="caps__group">
+          <h3>Accessibility standards &amp; assistive tech</h3>
+          <ul class="tags">
+            <li>WCAG 2.1 / 2.2 AA</li><li>Section 508</li><li>JAWS</li><li>ZoomText</li><li>Kurzweil 3000</li><li>Braille embosser</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="section" id="about" aria-labelledby="about-title">
+    <div class="wrap wrap--wide">
+      <div class="about-grid">
+        <div class="about-prose">
+          <span class="eyebrow eyebrow--accent">About</span>
+          <h2 id="about-title">Amanda the Carpenter, Builder of Creativity.</h2>
+          <p>
+            I&rsquo;m a passionate designer, accessibility specialist, and educator with a strong focus on creating
+            inclusive and innovative learning experiences. With expertise in instructional design, accessibility
+            compliance, and AI integration, I help organizations transform ideas into engaging and accessible
+            solutions.
+          </p>
+          <p class="pull">
+            Whether it&rsquo;s interactive eLearning, an accessibility review, or figuring out where AI actually
+            belongs in your workflow — the goal is the same: something people can genuinely use.
+          </p>
+          <p>
+            My background spans higher education, nonprofits, healthcare education, and food service — from course
+            shells and faculty training at colleges, to a virtual kitchen that let restaurant employees practice
+            building recipes, to a nonprofit website built on a volunteer budget. I like the projects where the
+            constraint is real and the audience is broad.
+          </p>
+          <p>
+            Based in Southern California and available for remote and on-site work.
+          </p>
+
+          <h3 style="margin-top:2.5rem;font-size:var(--text-lg);font-family:var(--font-body);font-weight:700;letter-spacing:0;">Organizations I&rsquo;ve worked with</h3>
+          <ul class="clients">
+            <li>Wienerschnitzel</li>
+            <li>University of Kentucky</li>
+            <li>Holy Family University</li>
+            <li>Escoffier</li>
+            <li>Concorde Career Colleges</li>
+            <li>Tri-City Chaplains</li>
+            <li>Solano Community College</li>
+            <li>Seattle Children&rsquo;s</li>
+            <li>Homewatch CareGivers</li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="side-card">
+            <h3>Education</h3>
+            <dl>
+              <dt>Master of Science, Instructional Design and Technology</dt>
+              <dd>California State University, Fullerton (MSIDT)</dd>
+            </dl>
+          </div>
+
+          <div class="side-card">
+            <h3>Features &amp; recognition</h3>
+            <ul class="award-list">
+              <li>
+                <span class="year">Feature</span>
+                <a href="https://www.teamedforlearning.com/online-course-accessibility-guidelines/" target="_blank" rel="noopener noreferrer">A Crash Course in Course Accessibility Guidelines — Teamed for Learning</a>
+              </li>
+              <li>
+                <span class="year">2021&ndash;2022</span>
+                Distinguished Full-Time Classified Employee of the Year
+              </li>
+              <li>
+                <span class="year">2017</span>
+                Phi Kappa Phi Honor Society member, Cal State Fullerton — 4.0 GPA
+              </li>
+              <li>
+                <span class="year">2015</span>
+                Cohort 14 Captain, MSIDT Program, Cal State Fullerton
+              </li>
+            </ul>
+          </div>
+
+          <div class="side-card">
+            <h3>Elsewhere</h3>
+            <ul class="contact__list">
+              <li>
+                <a href="https://www.linkedin.com/in/amandathecarpenter/" target="_blank" rel="noopener noreferrer">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M4.98 3.5A2.5 2.5 0 1 1 0 3.5a2.5 2.5 0 0 1 4.98 0zM.3 8.2h4.4V24H.3zM8.3 8.2h4.2v2.2h.06c.6-1.1 2.05-2.2 4.2-2.2 4.5 0 5.3 2.9 5.3 6.7V24h-4.4v-7.5c0-1.8 0-4.1-2.5-4.1s-2.9 1.9-2.9 4V24H8.3z"/></svg>
+                  LinkedIn
+                </a>
+              </li>
+              <li>
+                <a href="https://www.youtube.com/@amandateachestech" target="_blank" rel="noopener noreferrer">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6z"/></svg>
+                  YouTube — Amanda Teaches Tech
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="contact" id="contact" aria-labelledby="contact-title">
+    <div class="wrap wrap--wide contact__grid">
+      <div>
+        <span class="eyebrow eyebrow--accent">Contact</span>
+        <h2 id="contact-title">Let&rsquo;s discuss your next project.</h2>
+        <p class="lede" style="margin-bottom:1.5rem;">
+          Course build, accessibility review, training video, or a site that needs to work for everyone —
+          send a short note about what you&rsquo;re trying to do and I&rsquo;ll reply with next steps.
+        </p>
+        <a class="contact__email" href="mailto:amandathecarpenter@gmail.com?subject=Design%20Request">amandathecarpenter@gmail.com</a>
+        <p style="margin-top:1.25rem;">
+          <a class="btn" href="mailto:amandathecarpenter@gmail.com?subject=Design%20Request">
+            Email me
+            <svg viewBox="0 0 16 16" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M2 4h12v8H2z"/><path d="m2 4.5 6 4.5 6-4.5"/></svg>
+          </a>
+        </p>
+      </div>
+
+      <div>
+        <div class="side-card">
+          <h3>Good first messages include</h3>
+          <ul class="award-list">
+            <li><span class="year">01</span> What you&rsquo;re building or fixing</li>
+            <li><span class="year">02</span> Who the learners or users are</li>
+            <li><span class="year">03</span> Your timeline and any accessibility requirements</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap wrap--wide site-footer__inner">
+    <p style="margin:0;">&copy; <span id="year">2026</span> Amanda Carpenter. All rights reserved.</p>
+    <nav aria-label="Footer">
+      <ul>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="https://www.linkedin.com/in/amandathecarpenter/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        <li><a href="https://www.youtube.com/@amandateachestech" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+      </ul>
+    </nav>
+  </div>
+</footer>
+
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>
